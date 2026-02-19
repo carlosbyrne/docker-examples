@@ -14,7 +14,7 @@ app = Flask(__name__)
 #   ; curl http://127.0.0.1:5001/emoji
 @app.route('/', methods=['GET'])
 def get_health_check():
-    return "Hello world!"
+    return "Hello, from EC2!"
 
 
 
